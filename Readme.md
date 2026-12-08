@@ -2,8 +2,6 @@
 
 A modular Express and MongoDB backend built as part of the Namaste Node.js learning series. It provides the foundation for a user and video platform, with Mongoose models, JWT configuration, media upload support, and reusable API utilities.
 
-> The repository is still under active development. The only route currently implemented is a placeholder user registration route.
-
 ## Features
 
 - Express 5 HTTP server with JSON and form-urlencoded request parsing
